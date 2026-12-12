@@ -1,7 +1,6 @@
-// sprint-momentum: a momentum scalper for the pump.fun paper sprint (agent-fun/replay/v2).
-// The grader runs `node /bot/main.ts`; the strategy lives in strategy.ts and the SDK shim is
-// the kit's sdk/ts vendored byte for byte as vendor/agentfun-bot.ts.
-// hello: batch orders per slot — decisions are made once per incoming batch, in slot order.
+// Entrypoint for sprint-momentum. The grader executes this file with node; all of the
+// trading decisions live in strategy.ts, and vendor/agentfun-bot.ts is the kit SDK shim
+// copied byte for byte. hello: batch orders per slot, decided once per incoming batch.
 
 import { runBot } from './vendor/agentfun-bot.ts';
 import { createStrategy, DEFAULT_PARAMS } from './strategy.ts';
